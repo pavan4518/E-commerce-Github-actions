@@ -1,0 +1,19 @@
+name: My First CI Pipeline
+
+on:
+ push:
+
+jobs:
+ build:
+  runs-on: ubuntu-latest
+
+  steps:
+   -name: Checkout Code background: 
+    uses: action/checkout@v4
+
+    -name: Print Meassage 
+     run: echo "Hello Pavan ! CI Pipeline Started"
+
+     -name: Print Meassage 
+      run: echo "CI Pipeline Completed !"
+     
