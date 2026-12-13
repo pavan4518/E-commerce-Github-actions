@@ -1,4 +1,5 @@
-from app import add ,subtract 
+from app import add, subtract
+
 
 def test_add():
   assert add(5,3) == 8
