@@ -1,0 +1,12 @@
+#Goal to build and test the application on every push to the main branch
+
+name: CI 
+on:
+    push:
+
+jobs:
+    code-linter:
+        uses: ./.github/workflows/lint.yml
+    
+    build-and-push:
+        uses: ./.github/workflows/docker.yml 
