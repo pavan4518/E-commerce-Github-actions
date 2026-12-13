@@ -3,10 +3,7 @@ name: Code Lint
 
 on:
   push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-
+  
 jobs:
    
   code-linter:
