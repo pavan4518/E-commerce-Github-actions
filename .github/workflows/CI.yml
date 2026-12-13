@@ -9,4 +9,6 @@ jobs:
         uses: ./.github/workflows/lint.yml
     
     build-and-push:
+        secrets: inherit
+        needs: code-linter
         uses: ./.github/workflows/docker.yml 
